@@ -5,7 +5,7 @@ use strict;
 #use warnings;
 #no warnings 'uninitialized';
 package Readonly;
-our $VERSION = '2.05';
+our $VERSION = '2.06';
 $VERSION = eval $VERSION;
 
 # Autocroak (Thanks, MJD)
@@ -897,7 +897,7 @@ function work a lot smoother under perl 5.8+.
 
 =head1 Author
 
-Sanko Robinson <sanko@cpan.org> - http://sankorobinson.com/
+Sanko Robinson
 
 CPAN ID: SANKO
 
@@ -905,7 +905,7 @@ Original author: Eric J. Roode, roode@cpan.org
 
 =head1 License and Legal
 
-Copyright (C) 2013-2016 by Sanko Robinson <sanko@cpan.org>
+Copyright (C) 2013-2027 by Sanko Robinson
 
 Copyright (c) 2001-2004 by Eric J. Roode. All Rights Reserved.
 

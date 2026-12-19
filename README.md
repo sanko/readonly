@@ -1,4 +1,4 @@
-[![Actions Status](https://github.com/sanko/readonly/actions/workflows/linux.yaml/badge.svg)](https://github.com/sanko/readonly/actions) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/windows.yaml/badge.svg)](https://github.com/sanko/readonly/actions) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/osx.yaml/badge.svg)](https://github.com/sanko/readonly/actions) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/freebsd.yaml/badge.svg)](https://github.com/sanko/readonly/actions) [![MetaCPAN Release](https://badge.fury.io/pl/Readonly.svg)](https://metacpan.org/release/Readonly)
+[![Actions Status](https://github.com/sanko/readonly/actions/workflows/linux.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=linux) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/windows.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=windows) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/osx.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=osx) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/freebsd.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=freebsd) [![MetaCPAN Release](https://badge.fury.io/pl/Readonly.svg)](https://metacpan.org/release/Readonly)
 # NAME
 
 Readonly - Facility for creating read-only scalars, arrays, hashes
@@ -419,7 +419,7 @@ function work a lot smoother under perl 5.8+.
 
 # Author
 
-Sanko Robinson <sanko@cpan.org> - http://sankorobinson.com/
+Sanko Robinson
 
 CPAN ID: SANKO
 
@@ -427,7 +427,7 @@ Original author: Eric J. Roode, roode@cpan.org
 
 # License and Legal
 
-Copyright (C) 2013-2016 by Sanko Robinson <sanko@cpan.org>
+Copyright (C) 2013-2027 by Sanko Robinson
 
 Copyright (c) 2001-2004 by Eric J. Roode. All Rights Reserved.
 
