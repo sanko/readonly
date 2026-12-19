@@ -3,17 +3,14 @@
    "author" : [
       "Sanko Robinson"
    ],
-   "description" : "This is a facility for creating non-modifiable variables. This is useful for configuration files, headers, etc. It can also be useful as a development and debugging tool for catching updates to variables that should not be changed.",
    "dynamic_config" : 0,
-   "generated_by" : "App::mii v1.0.0",
-   "keywords" : [],
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
-      "open_source",
       "artistic_2"
    ],
    "meta-spec" : {
-      "url" : "https://metacpan.org/pod/CPAN::Meta::Spec",
-      "version" : 2
+      "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
+      "version" : "2"
    },
    "name" : "Readonly",
    "no_index" : {
@@ -54,31 +51,12 @@
          }
       }
    },
-   "provides" : {
-      "Readonly" : {
-         "file" : "lib/Readonly.pm",
-         "version" : "2.06"
-      },
-      "Readonly::Array" : {
-         "file" : "lib/Readonly.pm"
-      },
-      "Readonly::Hash" : {
-         "file" : "lib/Readonly.pm"
-      },
-      "Readonly::Scalar" : {
-         "file" : "lib/Readonly.pm"
-      }
-   },
-   "release_status" : "testing",
+   "release_status" : "unstable",
    "resources" : {
       "bugtracker" : {
          "web" : "https://github.com/sanko/readonly/issues"
       },
       "homepage" : "https://github.com/sanko/readonly",
-      "license" : [
-         "https://dev.perl.org/licenses/artistic.html",
-         "http://www.perlfoundation.org/artistic_license_2_0"
-      ],
       "repository" : {
          "type" : "git",
          "url" : "https://github.com/sanko/readonly.git",
@@ -90,16 +68,12 @@
    "x_contributors" : [
       "David Steinbrunner <dsteinbrunner@pobox.com>",
       "Michael Ivanchenko <ivanchenko.michael.work@gmail.com>",
-      "Peter Valdemar M�rch <pm@capmon.dk>",
+      "Peter Valdemar Mørch <pm@capmon.dk>",
       "Ronald Schmidt <ronaldxs@software-path.com>",
+      "Sanko Robinson <30663+sanko@users.noreply.github.com>",
+      "Sanko Robinson <sanko@cpan.org>",
       "vti <viacheslav.t@gmail.com>"
    ],
-   "x_ignore" : [
-      ".tidyallrc",
-      ".gitignore",
-      ".clang-format",
-      ".github/**"
-   ],
-   "x_serialization_backend" : "JSON::PP version 4.16",
+   "x_serialization_backend" : "JSON::PP version 4.18",
    "x_static_install" : 1
 }

@@ -1,4 +1,4 @@
-[![Actions Status](https://github.com/sanko/readonly/actions/workflows/linux.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=linux) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/windows.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=windows) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/osx.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=osx) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/freebsd.yaml/badge.svg?branch=master)](https://github.com/sanko/readonly/actions?workflow=freebsd) [![MetaCPAN Release](https://badge.fury.io/pl/Readonly.svg)](https://metacpan.org/release/Readonly)
+[![Actions Status](https://github.com/sanko/readonly/actions/workflows/linux.yaml/badge.svg?branch=main)](https://github.com/sanko/readonly/actions?workflow=linux) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/windows.yaml/badge.svg?branch=main)](https://github.com/sanko/readonly/actions?workflow=windows) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/osx.yaml/badge.svg?branch=main)](https://github.com/sanko/readonly/actions?workflow=osx) [![Actions Status](https://github.com/sanko/readonly/actions/workflows/freebsd.yaml/badge.svg?branch=main)](https://github.com/sanko/readonly/actions?workflow=freebsd) [![MetaCPAN Release](https://badge.fury.io/pl/Readonly.svg)](https://metacpan.org/release/Readonly)
 # NAME
 
 Readonly - Facility for creating read-only scalars, arrays, hashes
@@ -398,13 +398,7 @@ companion module Readonly::XS which is recommended but not required for perl
 not use the package variable `$Readonly::XSokay` in code/tests. For more, see
 ["Internals" in the section on Readonly's new internals](https://metacpan.org/pod/the%20section%20on%20Readonly%27s%20new%20internals#Internals).
 
-There are no non-core requirements.
-
-# Bug Reports
-
-If email is better for you, [my address is mentioned below](#author) but I
-would rather have bugs sent through the issue tracker found at
-http://github.com/sanko/readonly/issues.
+There are no non-core runtime requirements.
 
 # Acknowledgements
 

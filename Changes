@@ -1,6 +1,6 @@
 Revision history for Perl extension Readonly.
 
-[Unreleased]
+{{$NEXT}}
     - Removing defunct sanko@cpan.org address from metadata and docs
     - Workaround argument count message change around perl 5.26 (according to failing CPAN Tester
       reports such as https://www.cpantesters.org/cpan/report/846799aa-9e78-11e9-8bc6-d738850d707a)

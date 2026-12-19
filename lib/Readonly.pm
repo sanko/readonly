@@ -876,13 +876,7 @@ companion module Readonly::XS which is recommended but not required for perl
 not use the package variable C<$Readonly::XSokay> in code/tests. For more, see
 L<the section on Readonly's new internals/Internals>.
 
-There are no non-core requirements.
-
-=head1 Bug Reports
-
-If email is better for you, L<my address is mentioned below|/"Author"> but I
-would rather have bugs sent through the issue tracker found at
-http://github.com/sanko/readonly/issues.
+There are no non-core runtime requirements.
 
 =head1 Acknowledgements
 
